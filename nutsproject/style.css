@@ -1,0 +1,471 @@
+body{
+    margin:0;
+    padding:0;
+    color: #242424;
+    font-family: sans-serif;
+    overflow-x: hidden;
+  }
+  .box1 {
+    display: flex;
+    align-items: center;
+    justify-content: space-between; 
+    width: 100%;
+    height: 100vh;
+    background-color: brown;
+    padding: 20px;
+    box-sizing: border-box; 
+}
+
+.box1 .logotxt {
+    color: white; 
+    max-width: 50%; 
+}
+.box1 .logotxt h2{
+    font-size: 50px;
+    font-weight: 500;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    margin-left: 45%;
+}
+.box1 .logotxt h4{
+    font-size: 30px;
+    margin-left:10% ;
+    font-weight: 700;
+    white-space: nowrap;
+}
+.box1 img {
+    margin-top: 4.5%;
+    width: 45%; 
+    height:90%; 
+    
+}
+ header{
+    display: flex;
+    flex-wrap: wrap;
+    position: fixed;
+    z-index: 99;
+    width: 100%;
+    height: 100px;
+    font-family: sans-serif;
+    align-items: center;
+    justify-content: space-between;
+  
+  }
+  
+  header a{
+  font-weight: 700;
+  position: relative;
+  text-decoration: none;
+ display: inline-block;
+ padding: 10px;
+ border-radius: 15px;
+color: #FFF;
+  }
+    header a:hover{
+    cursor: pointer;
+    background-color: #FFF;
+    color: #000;
+ 
+  }
+  header a:hover::after{
+    transform: scaleX(1);
+  }
+  
+  header a:first-child{
+    margin-left: 30px;
+  }
+  
+  header a:last-child{
+    margin-right: 30px;
+  }
+  .parallax {
+    background-image: url('https://images7.alphacoders.com/436/436244.jpg');
+    height: 600px; 
+    background-attachment: fixed;
+    background-position: center; 
+    background-repeat: no-repeat;
+    background-size: cover; 
+    position: relative; 
+}
+
+.con {
+    height: 300px; 
+    background:url("https://www.codewithrandom.com/wp-content/uploads/2023/02/Screenshot_33.png") ;
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    font-size: 1.5rem;
+    font-weight: 400;
+    font-style: italic;
+    font-family: Arial, Helvetica, sans-serif;
+    justify-content: center;
+    align-items: center;
+   background-attachment: fixed;
+    position: relative;
+    z-index: 1;
+}
+.con p{
+    margin: 80px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.con h2{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    margin-bottom: -30px;
+}
+
+
+
+.parallax1 {
+    background-image: url('https://krishival.com/cdn/shop/files/Normal_3.jpg?v=1700222878&width=5205');
+    height: 600px; 
+    background-attachment: fixed;
+    background-position: center; 
+    background-repeat: no-repeat;
+    background-size: cover; 
+    position: relative; 
+}
+
+.con1 {
+    height: 300px; 
+    background:url("https://www.codewithrandom.com/wp-content/uploads/2023/02/Screenshot_33.png") ;
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    font-size: 1.5rem;
+    font-weight: 400;
+    font-style: italic;
+    font-family: Arial, Helvetica, sans-serif;
+    justify-content: center;
+    align-items: center;
+   background-attachment: fixed;
+    position: relative;
+    z-index: 1;
+}
+.con1 p{
+    margin: 80px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.con1 h2{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    margin-bottom: -30px;
+}
+
+
+.parallax2 {
+    background-image: url('https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-89373680/89373680.jpg');
+    height: 600px; 
+    background-attachment: fixed;
+    background-position: center; 
+    background-repeat: no-repeat;
+    background-size: cover; 
+    position: relative; 
+}
+
+.con2 {
+    height: 300px; 
+    background:url("https://www.codewithrandom.com/wp-content/uploads/2023/02/Screenshot_33.png") ;
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    font-size: 1.5rem;
+    font-weight: 400;
+    font-style: italic;
+    font-family: Arial, Helvetica, sans-serif;
+    justify-content: center;
+    align-items: center;
+   background-attachment: fixed;
+    position: relative;
+    z-index: 1; 
+   
+}
+.con2 p{
+    margin: 80px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.con2 h2{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    margin-bottom: -30px;
+}
+
+.parallax3 {
+    background-image: url('https://img.lovepik.com/photo/20211119/large/lovepik-walnut-picture_500218245.jpg');
+    height: 600px; 
+    background-attachment: fixed;
+    background-position: center; 
+    background-repeat: no-repeat;
+    background-size: cover; 
+    position: relative; 
+}
+
+.con3 {
+    height: 300px; 
+    background:url("https://www.codewithrandom.com/wp-content/uploads/2023/02/Screenshot_33.png") ;
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    font-size: 1.5rem;
+    font-weight: 400;
+    font-style: italic;
+    font-family: Arial, Helvetica, sans-serif;
+    justify-content: center;
+    align-items: center;
+   background-attachment: fixed;
+    position: relative;
+    z-index: 1; 
+   
+}
+.con3 p{
+    margin: 80px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.con3 h2{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    margin-bottom: -30px;
+}
+
+.parallax4 {
+    background-image: url('https://www.thedailymeal.com/img/gallery/why-pistachios-are-often-sold-in-their-shells/intro-1667403337.jpg');
+    height: 600px; 
+    background-attachment: fixed;
+    background-position: center; 
+    background-repeat: no-repeat;
+    background-size: cover; 
+    position: relative; 
+}
+
+.con4 {
+    height: 300px; 
+    background:url("https://www.codewithrandom.com/wp-content/uploads/2023/02/Screenshot_33.png") ;
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    font-size: 1.5rem;
+    font-weight: 400;
+    font-style: italic;
+    font-family: Arial, Helvetica, sans-serif;
+    justify-content: center;
+    align-items: center;
+   background-attachment: fixed;
+    position: relative;
+    z-index: 1; 
+   
+}
+
+.con4 p{
+    margin: 80px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.con4 h2{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    margin-bottom: -30px;
+}
+
+.parallax5 {
+    background-image: url('https://static.vecteezy.com/system/resources/previews/029/127/901/original/brazil-nuts-free-png.png');
+    height: 600px; 
+    background-attachment: fixed;
+    background-position: center; 
+    background-repeat: no-repeat;
+    background-size: cover; 
+    position: relative; 
+}
+
+.con5 {
+    height: 300px; 
+    background:url("https://www.codewithrandom.com/wp-content/uploads/2023/02/Screenshot_33.png") ;
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    font-size: 1.5rem;
+    font-weight: 400;
+    font-style: italic;
+    font-family: Arial, Helvetica, sans-serif;
+    justify-content: center;
+    align-items: center;
+   background-attachment: fixed;
+    position: relative;
+    z-index: 1;
+   
+}
+.con5 p{
+    margin: 80px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.con5 h2{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    margin-bottom: -30px;
+}
+
+.parallax6 {
+    background-image: url('https://w0.peakpx.com/wallpaper/495/753/HD-wallpaper-hazelnuts-nuts-leaves-food-hazelnut.jpg');
+    height: 600px; 
+    background-attachment: fixed;
+    background-position: center; 
+    background-repeat: no-repeat;
+    background-size: cover; 
+    position: relative; 
+}
+
+.con6 {
+    height: 300px; 
+    background:url("https://www.codewithrandom.com/wp-content/uploads/2023/02/Screenshot_33.png") ;
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    font-size: 1.5rem;
+    font-weight: 400;
+    font-style: italic;
+    font-family: Arial, Helvetica, sans-serif;
+    justify-content: center;
+    align-items: center;
+   background-attachment: fixed;
+    position: relative;
+    z-index: 1; 
+   
+}
+.con6 p{
+    margin: 80px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.con6 h2{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    margin-bottom: -30px;
+}
+
+.parallax7 {
+    background-image: url('https://thumbs.dreamstime.com/b/red-kuri-squash-sliced-path-isolated-white-172405594.jpg');
+    height: 600px; 
+    background-attachment: fixed;
+    background-position: center; 
+    background-repeat: no-repeat;
+    background-size: cover; 
+    position: relative; 
+}
+
+.con7 {
+    height: 300px; 
+    background:url("https://www.codewithrandom.com/wp-content/uploads/2023/02/Screenshot_33.png") ;
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    font-size: 1.5rem;
+    font-weight: 400;
+    font-style: italic;
+    font-family: Arial, Helvetica, sans-serif;
+    justify-content: center;
+    align-items: center;
+   background-attachment: fixed;
+    position: relative;
+    z-index: 1;
+   
+}
+.con7 p{
+    margin: 80px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.con7 h2{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    margin-bottom: -30px;
+}
+
+.parallax8 {
+    background-image: url('https://png.pngtree.com/png-clipart/20220909/original/pngtree-organic-pecan-halves-png-image_8494303.png');
+    height: 600px; 
+    background-attachment: fixed;
+    background-position: center; 
+    background-repeat: no-repeat;
+    background-size: cover; 
+    position: relative; 
+}
+
+.con8 {
+    height: 300px; 
+    background:url("https://www.codewithrandom.com/wp-content/uploads/2023/02/Screenshot_33.png") ;
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    font-size: 1.5rem;
+    font-weight: 400;
+    font-style: italic;
+    font-family: Arial, Helvetica, sans-serif;
+    justify-content: center;
+    align-items: center;
+   background-attachment: fixed;
+    position: relative;
+    z-index: 1;
+   
+}
+.con8 p{
+    margin: 80px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.con8 h2{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    margin-bottom: -30px;
+}
+
+.parallax9 {
+    background-image: url('https://png.pngtree.com/thumb_back/fh260/background/20240411/pngtree-macadamia-nuts-with-leaf-isolated-on-white-background-image_15657470.jpg');
+    height: 600px; 
+    background-attachment: fixed;
+    background-position: center; 
+    background-repeat: no-repeat;
+    background-size: cover; 
+    position: relative; 
+}
+
+.con9 {
+    height: 300px; 
+    background:url("https://www.codewithrandom.com/wp-content/uploads/2023/02/Screenshot_33.png") ;
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    font-size: 1.5rem;
+    font-weight: 400;
+    font-style: italic;
+    font-family: Arial, Helvetica, sans-serif;
+    justify-content: center;
+    align-items: center;
+   background-attachment: fixed;
+    position: relative;
+    z-index: 1; 
+   
+}
+.con9 p{
+    margin: 80px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.con9 h2{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    margin-bottom: -30px;
+}
+.button {
+    padding: 10px 20px;
+    background-color: rgba(255, 255, 255, 0.5);
+    color: #fff;
+    text-decoration: none;
+    border-radius: 5px;
+  }
+  .button:hover {
+    background-color: #eaeced;
+  }
+  footer{
+    background-color: rgb(234, 228, 228);
+    text-align: center;
+    height: 100px;
+    padding-top: 3%;
+  }
+  .pt-4 a{
+    padding:10px;
+    margin-top: 5%;
+    color: #0a0909;
+  
+  }
+  .p-3{
+    margin-top: 2%;
+    color: rgb(11, 11, 11);
+  }
+  .text-body{
+    color: #030303;
+    
+  }
+  
